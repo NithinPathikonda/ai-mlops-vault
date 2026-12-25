@@ -33,7 +33,7 @@ Many beginners ask: *"Why don't we just Fine-Tune the model on our company docum
 
 ---
 
-## ⚙️ Level 3: The 5 Steps of the RAG Pipeline
+## ⚙️ Level 3: The 7 Steps of the RAG Pipeline
 
 ```
 1. INGESTION      Company PDF / Docs / Notion pages
@@ -74,4 +74,14 @@ Run the companion Python script in this directory:
 ```bash
 python3 rag_from_scratch.py
 ```
-*(Demonstrates a complete RAG system from scratch in pure Python with zero dependencies!)*
+*(Demonstrates chunking, retrieval and prompt building in pure Python with zero dependencies!)*
+
+Ask your own question, and add `--generate` to get a real answer from an LLM:
+```bash
+export PROXY_API_KEY=...   # from your personal-open-router .env
+python3 rag_from_scratch.py "How many sick days do I get?" --generate
+```
+This needs [personal-open-router](https://github.com/NithinPathikonda/personal-open-router) running locally. For any other OpenAI-compatible API, set `LLM_BASE_URL` and `LLM_MODEL`, and put that API's key in `PROXY_API_KEY`.
+
+### 🧪 Try to break it
+Ask *"What is the vacation carry-over limit?"*. The answer is in the leave policy, but the text says *"rolled over"*, so matching depends on shared words such as "the" and "is". Real embeddings fix this by comparing meaning instead of words.
