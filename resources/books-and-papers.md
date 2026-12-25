@@ -26,4 +26,4 @@ A curated collection of top-tier resources for Artificial Intelligence and MLOps
 - [MLOps Community](https://mlops.community/)
 - [Chip Huyen's Blog](https://huyenchip.com/)
 - [Eugene Yan's Applied ML Blog](https://eugeneyan.com/)
-- [The Full Stack 70-LLM / Full Stack Deep Learning](https://fullstackdeeplearning.com/)
+- [The Full Stack (Full Stack Deep Learning)](https://fullstackdeeplearning.com/)
