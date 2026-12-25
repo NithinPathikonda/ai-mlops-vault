@@ -7,3 +7,6 @@ Covers mathematical foundations, statistics, probability, and standard scientifi
 - Multivariable Calculus & Gradient Descent
 - Probability Distributions, Bayes' Rule, and Hypothesis Testing
 - Python Scientific Stack: NumPy, Pandas, Polars
+
+### Lessons
+- [Gradient Descent](./01-gradient-descent/)

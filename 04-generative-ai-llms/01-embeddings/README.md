@@ -41,7 +41,7 @@ When you pass a sentence like *"The puppy chased the ball"* into an embedding mo
 [0.0142, -0.0431, 0.0892, 0.1201, -0.0053, ... 1,536 numbers]
 ```
 
-If you also embed *"The dog ran after the toy"*, its list of numbers will be **almost identical**, even though **not a single word is the same!**
+If you also embed *"The dog ran after the toy"*, its list of numbers will be **very close**, even though **the key words are all different!**
 
 ---
 
@@ -51,7 +51,9 @@ To find out if two texts mean the same thing, computers measure the **angle** be
 
 - If two vectors point in the exact same direction: Similarity = **1.0 (100% Match)**
 - If they are completely unrelated (perpendicular): Similarity = **0.0**
-- If they mean the opposite: Similarity = **-1.0**
+- If two vectors point in opposite directions: Similarity = **-1.0**
+
+> ⚠️ **Common mistake:** -1.0 does *not* mean "opposite meaning". Words like *hot* and *cold* appear in similar contexts, so real models usually score them as quite **similar**.
 
 This formula is called **Cosine Similarity**.
 
