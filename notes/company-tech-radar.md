@@ -10,8 +10,8 @@ Whenever you see a technology at work, add it here, learn it from first principl
 | Concept / Technology | What It Does (In 1 Line) | Where It Fits | Status | Deep Dive Link |
 | :--- | :--- | :--- | :---: | :--- |
 | **Embeddings** | Translates words/ideas into coordinate vectors | GenAI / NLP | 🟢 Mastered | [`04-generative-ai-llms/01-embeddings/`](../04-generative-ai-llms/01-embeddings/) |
-| **Vector Database** | High-speed storage for searching embeddings (e.g. Pinecone, Chroma, Qdrant) | GenAI / Storage | 🟡 Up Next | *TBD* |
-| **RAG (Retrieval-Augmented Gen)** | Gives an LLM relevant company docs before it answers | GenAI / Search | ⚪ Queued | *TBD* |
+| **Vector Database** | High-speed storage for searching embeddings (e.g. Pinecone, Chroma, Qdrant) | GenAI / Storage | 🟡 Up Next | [`04-generative-ai-llms/03-vector-databases/`](../04-generative-ai-llms/03-vector-databases/) |
+| **RAG (Retrieval-Augmented Gen)** | Gives an LLM relevant company docs before it answers | GenAI / Search | ⚪ Queued | [`04-generative-ai-llms/02-rag/`](../04-generative-ai-llms/02-rag/) |
 | **Docker** | Packages code + dependencies into a portable container | MLOps Core | ⚪ Queued | *TBD* |
 | **FastAPI** | High-speed Python framework for serving ML model APIs | Model Serving | ⚪ Queued | *TBD* |
 | **MLflow** | Tracks parameters, metrics, and models across training runs | MLOps Tracking | ⚪ Queued | *TBD* |
